@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>個人自我介紹 | Alex Lin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="回到首頁">Alex Lin</a>
+    <button class="nav-toggle" type="button" aria-label="開啟選單" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" aria-label="主要導覽">
+      <a href="#about">關於我</a>
+      <a href="#skills">技能</a>
+      <a href="#projects">作品</a>
+      <a href="#contact">聯絡</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <div class="portrait">
+          <span>A</span>
+        </div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow">Frontend Developer / Creative Builder</p>
+        <h1>你好，我是 Alex。把想法整理成清楚、好用、帶點溫度的數位體驗。</h1>
+        <p class="hero-copy">我專注於網頁介面、互動設計與前端開發，喜歡把複雜需求轉化成容易理解的產品流程。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">查看作品</a>
+          <a class="button secondary" href="#contact">聯絡我</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="section-heading">
+        <p class="eyebrow">About</p>
+        <h2>關於我</h2>
+      </div>
+      <div class="about-grid">
+        <p>我是一位重視細節與使用者感受的前端開發者。過去參與過品牌網站、內部管理工具與活動頁面製作，熟悉從需求釐清、介面規劃到上線維護的流程。</p>
+        <p>我相信好的網站應該同時具備清楚的資訊層級、穩定的效能與舒服的視覺節奏。工作之外，我喜歡研究新工具、整理筆記，也會用小專案練習新的互動想法。</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Skills</p>
+        <h2>核心技能</h2>
+      </div>
+      <div class="skill-list">
+        <article class="skill-card">
+          <h3>前端開發</h3>
+          <p>HTML、CSS、JavaScript、響應式版面與瀏覽器相容性調整。</p>
+        </article>
+        <article class="skill-card">
+          <h3>介面設計</h3>
+          <p>資訊架構、元件化思維、設計系統落地與互動狀態規劃。</p>
+        </article>
+        <article class="skill-card">
+          <h3>協作交付</h3>
+          <p>Git 版本控制、需求拆解、文件整理與跨角色溝通。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects-section">
+      <div class="section-heading">
+        <p class="eyebrow">Projects</p>
+        <h2>精選作品</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-image image-dashboard" aria-hidden="true"></div>
+          <div>
+            <h3>營運儀表板</h3>
+            <p>為團隊建立可快速掃描指標的後台介面，改善資料檢視效率。</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-image image-brand" aria-hidden="true"></div>
+          <div>
+            <h3>品牌形象網站</h3>
+            <p>以清楚的視覺層級呈現服務內容，並兼顧手機與桌機瀏覽體驗。</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-image image-tool" aria-hidden="true"></div>
+          <div>
+            <h3>互動工具頁</h3>
+            <p>設計即時回饋的操作流程，讓使用者能更快完成設定與預覽。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="section-heading">
+        <p class="eyebrow">Contact</p>
+        <h2>一起聊聊</h2>
+      </div>
+      <div class="contact-panel">
+        <p>正在尋找能把想法做成網站的人嗎？歡迎寄信或透過社群聯繫我。</p>
+        <div class="contact-links">
+          <a href="mailto:alex@example.com">alex@example.com</a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Alex Lin. All rights reserved.</p>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="回到頁面頂端">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
